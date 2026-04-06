@@ -1,0 +1,138 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PlatformIO: Build (esp32-s3-4-0)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-0",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {}
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": false
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Upload + Monitor (esp32-s3-4-0)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-0 -t upload -t monitor",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Build (esp32-s3-4-2)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-2",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Upload + Monitor (esp32-s3-4-2)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-2 -t upload -t monitor",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Build (esp32-s3-4-3)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-3",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Upload + Monitor (esp32-s3-4-3)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-3 -t upload -t monitor",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Build (esp32-s3-4-4)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-4",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    },
+    {
+      "label": "PlatformIO: Upload + Monitor (esp32-s3-4-4)",
+      "type": "shell",
+      "command": "pio run -e esp32-s3-4-4 -t upload -t monitor",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [
+        "$platformio"
+      ]
+    }
+  ]
+}

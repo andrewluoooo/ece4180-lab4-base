@@ -1,0 +1,6 @@
+{
+    "clangd.arguments": [
+        "--compile-commands-dir=/Users/andrewluo/GT/SP26/lab4-final",
+        "--query-driver=/Users/andrewluo/.platformio/packages/toolchain-*/bin/*,/Users/andrewluo/.platformio/packages/tool-*/bin/*"
+    ]
+}
